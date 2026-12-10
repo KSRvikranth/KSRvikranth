@@ -40,7 +40,7 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,cpp,java,js" />
+<img src="https://skillicons.dev/icons?i=python,java,js" />
 
 </div>
 
