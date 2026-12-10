@@ -109,15 +109,17 @@
 ---
 
 
+
 # 📊 GitHub Analytics
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=KSRvikranth&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=C084FC&icon_color=C084FC&rank_icon=github" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=KSRvikranth&show_icons=true&theme=tokyonight&hide_border=true" />
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KSRvikranth&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=C084FC" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KSRvikranth&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
+
 
 ---
 
@@ -131,13 +133,15 @@
 
 ---
 
+
 # 📈 Contribution Graph
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=KSRvikranth&bg_color=0d1117&color=c084fc&line=a855f7&point=ffffff&area=true&hide_border=true" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=KSRvikranth&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution Graph" />
 
 </div>
+
 
 ---
 
