@@ -17,85 +17,6 @@
 
 ---
 
-# 🧑‍💻 whoami.cpp
-
-🚀 Compile `vikranth_profile.cpp`
-
-```cpp
-#include <iostream>
-#include <vector>
-#include <string>
-using namespace std;
-
-class Vikranth {
-
-private:
-
-    string name = "K S R VIKRANTH";
-
-    string education = "Data Science - Aditya University";
-
-    vector<string> strengths = {
-        "Data Structures & Algorithms",
-        "Competitive Programming",
-        "Python Programming",
-        "Artificial Intelligence",
-        "Computer Vision",
-        "Full Stack Development",
-        "Agentic AI Development"
-    };
-
-    vector<string> goals = {
-        "Building intelligent AI applications",
-        "Developing real-world software solutions",
-        "Exploring Machine Learning and Deep Learning",
-        "Creating scalable Agentic AI systems",
-        "Becoming a better problem solver"
-    };
-
-public:
-
-    void initialize() {
-        cout << "⚡ Initializing Developer Profile..." << endl;
-    }
-
-    void showStrengths() {
-
-        cout << "\n🧠 Core Strengths:\n";
-
-        for(string skill : strengths) {
-            cout << "➜ " << skill << endl;
-        }
-    }
-
-    void futureVision() {
-
-        cout << "\n🚀 Future Goals:\n";
-
-        for(string goal : goals) {
-            cout << "➜ " << goal << endl;
-        }
-    }
-
-    void philosophy() {
-
-        cout << "\nCode • Learn • Build • Innovate"
-             << endl;
-    }
-};
-
-int main() {
-
-    Vikranth developer;
-
-    developer.initialize();
-    developer.showStrengths();
-    developer.futureVision();
-    developer.philosophy();
-
-    return 0;
-}
-```
 
 🚀 **"Think logically. Code creatively. Build intelligently."**
 
@@ -169,53 +90,24 @@ int main() {
 
 ---
 
-# ⚔️ Competitive Programming
 
-<div align="center">
+## 🏆 Competitive Programming
 
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-<img src="https://img.shields.io/badge/Problem%20Solving-8A2BE2?style=for-the-badge&logo=codeforces&logoColor=white" />
+<p align="center">
+  <a href="https://leetcode.com/u/KSR_Vikranth/">
+    <img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark&font=Baloo&ext=contest" alt="LeetCode Stats"/>
+  </a>
+</p>
 
-<br/><br/>
+<p align="center">
+  <a href="https://leetcode.com/u/KSR_Vikranth/">
+    <img src="https://img.shields.io/badge/LeetCode-View%20My%20Profile-orange?style=for-the-badge&logo=leetcode" alt="LeetCode Profile"/>
+  </a>
+</p>
 
-**My focus areas**
-
-- Arrays and Strings
-- Mathematics and Number Theory
-- Recursion and Backtracking
-- Sorting and Searching
-- Dynamic Programming
-- Greedy Algorithms
-- Graphs and Trees
-
-</div>
 
 ---
 
-# 🚀 Featured Projects
-
-<div align="center">
-
-<a href="https://github.com/KSRvikranth/voice-cloning-detection">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=KSRvikranth&repo=voice-cloning-detection&theme=tokyonight&hide_border=true" />
-</a>
-
-</div>
-
-### 🛡️ VoxShield – Voice Cloning Detection
-
-- AI-powered voice cloning detection.
-- Focused on identifying synthetic and cloned voices.
-- Exploring machine learning and audio-based detection techniques.
-
-### 🏨 Shelton Hospitality – Hotel Management AI Agent
-
-- AI-powered hotel management automation.
-- Intelligent reservation management.
-- AI agents for hotel operations and guest interactions.
-- Exploring voice AI, predictive analytics and smart hotel systems.
-
----
 
 # 📊 GitHub Analytics
 
